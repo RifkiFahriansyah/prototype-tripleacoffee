@@ -94,7 +94,13 @@ export default function Navbar() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    onClick={() => setMobileOpen(false)}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      setMobileOpen(false);
+                      setTimeout(() => {
+                        document.querySelector(link.href)?.scrollIntoView({ behavior: "smooth" });
+                      }, 300);
+                    }}
                     className="block text-white/85 hover:text-white text-base font-medium tracking-wide py-1 transition-colors duration-200"
                   >
                     {link.label}
@@ -104,7 +110,13 @@ export default function Navbar() {
               <li>
                 <a
                   href="#footer"
-                  onClick={() => setMobileOpen(false)}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setMobileOpen(false);
+                    setTimeout(() => {
+                      document.querySelector("#footer")?.scrollIntoView({ behavior: "smooth" });
+                    }, 300);
+                  }}
                   className="inline-flex items-center gap-1.5 px-6 py-2.5 rounded-full bg-deep-red text-white font-semibold tracking-wider uppercase text-sm hover:opacity-90 transition-all duration-200"
                 >
                   <MapPin size={14} />

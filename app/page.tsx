@@ -1,9 +1,9 @@
-import Navbar         from "@/components/Navbar";
-import Hero           from "@/components/Hero";
-import BrandStory     from "@/components/BrandStory";
-import MascotCorner   from "@/components/MascotCorner";
-import SignatureMenu  from "@/components/SignatureMenu";
-import Footer         from "@/components/Footer";
+import Navbar              from "@/components/Navbar";
+import Hero               from "@/components/Hero";
+import BrandStory         from "@/components/BrandStory";
+import MascotCorner       from "@/components/MascotCorner";
+import SignatureMenuSection from "@/components/SignatureMenuSection";
+import Footer             from "@/components/Footer";
 
 /**
  * Triple A Coffee — Single Page Application
@@ -27,7 +27,7 @@ export default function Home() {
       <Hero />
       <BrandStory />
       <MascotCorner />
-      <SignatureMenu />
+      <SignatureMenuSection />
       <Footer />
     </main>
   );
